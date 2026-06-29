@@ -1,0 +1,17 @@
+{
+  "users": {
+    "local": {
+      "username": "local",
+      "password_hash": "25bf8e1a2393f1108d37029b3df5593236c755742ec93465bbafa9b290bddcf6",
+      "credits": 148,
+      "created_at": "2026-06-27T18:19:04.172730"
+    },
+    "123456": {
+      "username": "123456",
+      "password_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "credits": 1,
+      "created_at": "2026-06-28T21:12:17.842532"
+    }
+  },
+  "orders": {}
+}
